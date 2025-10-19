@@ -1,0 +1,14 @@
+html {
+  background-color: rgba(140, 206, 233, 0.551);
+  font-size: 20px;
+}
+
+ul {
+  background: rgb(202, 248, 220);
+  padding: 10px;
+  border: 1px solid black;
+}
+
+li {
+  margin-left: 20px;
+}
